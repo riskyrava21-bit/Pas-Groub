@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prima Auto Seven — Kasir Bengkel</title>
+<style>
+:root{--blue:#0755b7;--blue2:#0d65d4;--red:#e5222a;--ink:#202124;--muted:#70757a;--line:#ddd;--soft:#f4f5f7}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef1f5;color:var(--ink)}
+button,input,select{font:inherit}.app{min-height:100vh}.topbar{height:64px;background:#fff;border-bottom:1px solid #ddd;display:flex;align-items:center;justify-content:space-between;padding:0 22px;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.brand img{width:150px;height:42px;object-fit:contain}.brand span{font-size:13px;color:#555}.top-actions{display:flex;gap:8px}.btn{border:0;border-radius:8px;padding:10px 14px;cursor:pointer;font-weight:700}.btn.primary{background:var(--blue);color:#fff}.btn.light{background:#eef3fb;color:#174e94}.btn.danger{background:#fff0f0;color:#c51d25}.layout{display:grid;grid-template-columns:330px 1fr;gap:18px;max-width:1500px;margin:18px auto;padding:0 18px}.panel{background:#fff;border:1px solid #ddd;border-radius:12px;box-shadow:0 3px 12px #00000008}.form-panel{padding:18px;height:max-content;position:sticky;top:82px}.form-panel h2{margin:0 0 14px;font-size:19px}.section-title{font-size:12px;font-weight:800;color:#777;text-transform:uppercase;margin:17px 0 8px;letter-spacing:.5px}.field{margin-bottom:10px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:5px}.field input,.field select{width:100%;border:1px solid #d5d8dc;border-radius:7px;padding:9px 10px;outline:none;background:#fff}.field input:focus{border-color:var(--blue)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.item-editor{border:1px solid #ddd;border-radius:8px;padding:10px;margin-bottom:8px}.item-row{display:grid;grid-template-columns:1fr 70px 105px 34px;gap:7px;align-items:end}.item-row .field{margin:0}.remove{height:38px;border:0;border-radius:7px;background:#fff0f0;color:#c00;cursor:pointer;font-weight:800}.add{width:100%;border:1px dashed #9ab6dc;background:#f7fbff;color:#0755b7;padding:9px;border-radius:8px;font-weight:700;cursor:pointer}.save{width:100%;margin-top:14px}.history{margin-top:18px;border-top:1px solid #eee;padding-top:14px}.history-item{padding:9px;border:1px solid #eee;border-radius:7px;margin-top:7px;cursor:pointer;font-size:12px}.history-item:hover{background:#f7f9fc}.preview-wrap{display:flex;justify-content:center}.invoice{width:min(100%,900px);background:#fff;min-height:1120px;padding:42px 54px;box-shadow:0 4px 18px #00000012;position:relative;overflow:hidden}.invoice:after{content:"PRIMA AUTO SEVEN";position:absolute;left:50%;top:58%;transform:translate(-50%,-50%) rotate(-4deg);font-size:72px;font-weight:900;color:#0755b7;opacity:.045;white-space:nowrap;pointer-events:none}.inv-head{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:28px;border-bottom:3px solid var(--red)}.logo-area img{width:300px;max-width:100%;height:75px;object-fit:contain;object-position:left center}.tagline{font-weight:800;margin-top:2px;font-size:18px}.invoice-title{font-size:46px;font-weight:900;margin-top:20px}.meta{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px;margin:24px 0}.meta-block{display:grid;grid-template-columns:88px 10px 1fr;font-size:13px;line-height:1.7}.meta-block strong{font-size:16px}.service-title{font-size:21px;font-weight:900;margin:8px 0}.vehicle{display:grid;grid-template-columns:1.2fr 1fr 1fr;background:#f2f2f2;padding:11px 12px;margin-bottom:32px;font-size:13px}.vehicle>div{padding:0 10px;border-right:1px solid #555}.vehicle>div:last-child{border:0}.vehicle b{margin-right:25px}.items{width:100%;border-collapse:collapse;font-size:13px}.items th{background:var(--blue);color:#fff;text-align:left;padding:10px}.items td{padding:9px 10px;border-bottom:1px solid #eee}.items th:nth-child(1),.items td:nth-child(1){width:45px}.items th:nth-child(3),.items td:nth-child(3){width:90px;text-align:center}.items th:nth-child(4),.items td:nth-child(4),.items th:nth-child(5),.items td:nth-child(5){width:120px;text-align:right}.total-row td{font-weight:800;border-top:2px solid #557cff;background:#f5f5f5}.summary{display:flex;justify-content:space-between;gap:30px;margin-top:20px}.note{font-size:13px;max-width:350px}.amounts{min-width:280px}.amount-line{display:flex;justify-content:space-between;margin:8px 0}.grand{font-weight:900;font-size:16px}.bottom{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:28px}.guarantee{border:1px solid #ddd;background:#f6f6f6}.guarantee h4{margin:0;background:var(--blue);color:#fff;text-align:center;padding:8px}.guarantee p{padding:0 12px;font-size:12px}.warning{border-top:1px solid #557cff;color:#e22;padding:10px 8px;font-size:11px;font-weight:800}.sign{text-align:center;margin-top:22px}.sign .scribble{font-family:cursive;font-size:42px;margin:20px 0 8px;transform:rotate(-7deg)}.signature-img{width:145px;height:78px;object-fit:contain;margin:12px auto 4px;display:block}.contact{margin-top:38px;font-size:12px}.contact h4{color:var(--blue);font-size:15px;margin:0 0 8px}.contact div{margin:4px 0}.print-only{display:none}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.form-panel{position:static}.invoice{padding:28px 24px}.invoice-title{font-size:36px}.meta{grid-template-columns:1fr}.vehicle{grid-template-columns:1fr;gap:8px}.vehicle>div{border:0}.bottom{grid-template-columns:1fr}.summary{flex-direction:column}.amounts{width:100%}}
+@media print{body{background:#fff}.topbar,.form-panel{display:none!important}.layout{display:block;margin:0;padding:0}.preview-wrap{display:block}.invoice{box-shadow:none;width:210mm;min-height:297mm;padding:14mm 15mm;margin:0}.print-only{display:block}.invoice:after{opacity:.05}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><img src="logo.png"><span>Kasir Bengkel</span></div>
+  <div class="top-actions">
+    <button class="btn light" onclick="newInvoice()">Invoice Baru</button>
+    <button class="btn primary" onclick="window.print()">Cetak Invoice</button>
+  </div>
+</header>
+
+<div class="layout">
+<aside class="panel form-panel">
+  <h2>Input Transaksi</h2>
+
+  <div class="section-title">Data Invoice</div>
+  <div class="grid2">
+    <div class="field"><label>No. Invoice</label><input id="invNo"></div>
+    <div class="field"><label>Tanggal</label><input id="date" type="date"></div>
+  </div>
+
+  <div class="section-title">Pelanggan</div>
+  <div class="field"><label>Nama</label><input id="customer" placeholder="Nama pelanggan"></div>
+  <div class="field"><label>No. Telp</label><input id="phone" placeholder="08xxxxxxxxxx"></div>
+
+  <div class="section-title">Kendaraan</div>
+  <div class="field"><label>Kendaraan</label><input id="vehicle" placeholder="Contoh: Polytron Fox R"></div>
+  <div class="grid2">
+    <div class="field"><label>Plat Nomor</label><input id="plate" placeholder="F 6804 FJO"></div>
+    <div class="field"><label>Pembayaran</label><select id="payment"><option>CASH</option><option>TRANSFER</option><option>QRIS</option><option>DEBIT</option></select></div>
+  </div>
+
+  <div class="section-title">Daftar Jasa / Barang</div>
+  <div id="editor"></div>
+  <button class="add" onclick="addItem()">+ Tambah Item</button>
+
+  <div class="grid2" style="margin-top:10px">
+    <div class="field"><label>Diskon</label><input id="discount" type="number" value="0" min="0"></div>
+    <div class="field"><label>Garansi</label><input id="warranty" value="17 Agt 17 Okt"></div>
+  </div>
+  <div class="field"><label>Catatan</label><input id="note" value="Terima kasih sudah servis kendaraan anda di bengkel kami"></div>
+
+  <button class="btn primary save" onclick="saveInvoice()">Simpan Transaksi</button>
+  <div class="history"><b style="font-size:13px">Riwayat Transaksi</b><div id="history"></div></div>
+</aside>
+
+<main class="preview-wrap">
+<section class="invoice" id="invoice">
+  <div class="inv-head">
+    <div class="logo-area"><img src="logo.png"><div class="tagline">Bengkel Spesialis Komstir</div></div>
+    <div class="invoice-title">INVOICE</div>
+  </div>
+
+  <div class="meta">
+    <div class="meta-block"><span>No. Invoice</span><span>:</span><span id="pInvNo"></span><span>Tanggal</span><span>:</span><span id="pDate"></span></div>
+    <div class="meta-block"><span>Tagihan kepada</span><span>:</span><strong id="pCustomer"></strong></div>
+    <div class="meta-block"><span>Telp</span><span>:</span><span id="pPhone"></span></div>
+  </div>
+
+  <div class="service-title">BIAYA SERVIS</div>
+  <div class="vehicle">
+    <div><b>Kendaraan</b><span id="pVehicle"></span></div>
+    <div><b>Plat Nomor</b><span id="pPlate"></span></div>
+    <div><b>Pembayaran</b><span id="pPayment"></span></div>
+  </div>
+
+  <table class="items">
+    <thead><tr><th>No</th><th>Diskripsi</th><th>Kuantitas</th><th>Harga</th><th>Total</th></tr></thead>
+    <tbody id="pItems"></tbody>
+    <tfoot><tr class="total-row"><td colspan="4" style="text-align:center">Jumlah total</td><td id="pSubtotal"></td></tr></tfoot>
+  </table>
+
+  <div class="summary">
+    <div class="note" id="pNote"></div>
+    <div class="amounts">
+      <div class="amount-line"><span>SUB TOTAL</span><span id="pSub2"></span></div>
+      <div class="amount-line"><span>DISKON</span><span id="pDiscount"></span></div>
+      <div class="amount-line grand"><span>TOTAL</span><span id="pGrand"></span></div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="guarantee">
+      <h4>Masa Garansi</h4>
+      <p><b>1</b> &nbsp; Servis Komstir &nbsp;&nbsp; <span id="pWarranty"></span></p>
+      <div class="warning">JIKA MELEWATI MASA GARANSI TIDAK BISA DI KLAIM ALIAS HANGUS!!!</div>
+    </div>
+    <div class="sign">
+      <div>Hormat Kami,</div>
+      <img class="signature-img" src="signature.png" alt="Tanda tangan" />
+      <b>Rava</b><br><span style="color:#777">Admin Dan Mekanik</span>
+    </div>
+  </div>
+
+  <div class="contact">
+    <h4>Informasi Kontak</h4>
+    <div><b style="display:inline-block;width:55px">Alamat</b> : Perumahan Villa Tamansari Estate jl.Edelwis,<br><span style="margin-left:60px">Kec.Tamansari, Kab.Bogor, Jawa Barat</span></div>
+    <div><b style="display:inline-block;width:55px">Telp</b> : 0813 1741 5171</div>
+  </div>
+</section>
+</main>
+</div>
+</div>
+
+<script>
+const rupiah=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n)||0);
+const $=id=>document.getElementById(id);
+let items=[{name:'Jasa',qty:1,price:125000},{name:'Daytona Stering Ball',qty:1,price:135000}];
+
+function today(){return new Date().toISOString().slice(0,10)}
+function makeNo(){return 'INV-'+Date.now().toString().slice(-8)}
+function addItem(item={name:'',qty:1,price:0}){items.push(item);renderEditor();update()}
+function removeItem(i){items.splice(i,1);renderEditor();update()}
+function renderEditor(){
+  $('editor').innerHTML=items.map((x,i)=>`
+  <div class="item-editor"><div class="item-row">
+    <div class="field"><label>Deskripsi</label><input value="${esc(x.name)}" oninput="items[${i}].name=this.value;update()"></div>
+    <div class="field"><label>Qty</label><input type="number" min="1" value="${x.qty}" oninput="items[${i}].qty=+this.value||1;update()"></div>
+    <div class="field"><label>Harga</label><input type="number" min="0" value="${x.price}" oninput="items[${i}].price=+this.value||0;update()"></div>
+    <button class="remove" onclick="removeItem(${i})">×</button>
+  </div></div>`).join('');
+}
+function esc(s){return String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')}
+function val(id){return $(id).value}
+function update(){
+  $('pInvNo').textContent=val('invNo'); $('pDate').textContent=val('date');
+  $('pCustomer').textContent=val('customer')||'-'; $('pPhone').textContent=val('phone')||'-';
+  $('pVehicle').textContent=val('vehicle')||'-'; $('pPlate').textContent=val('plate')||'-'; $('pPayment').textContent=val('payment');
+  let sub=0;
+  $('pItems').innerHTML=items.map((x,i)=>{let t=(+x.qty||0)*(+x.price||0);sub+=t;return `<tr><td>${i+1}</td><td>${esc(x.name)||'-'}</td><td>${x.qty}</td><td>${rupiah(x.price)}</td><td>${rupiah(t)}</td></tr>`}).join('');
+  for(let i=items.length;i<10;i++) $('pItems').insertAdjacentHTML('beforeend','<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>');
+  let disc=+val('discount')||0, grand=Math.max(0,sub-disc);
+  $('pSubtotal').textContent=rupiah(sub);$('pSub2').textContent=rupiah(sub);$('pDiscount').textContent=rupiah(disc);$('pGrand').textContent=rupiah(grand);
+  $('pWarranty').textContent=val('warranty')||'-'; $('pNote').textContent='*'+(val('note')||'');
+}
+function wire(){
+  ['invNo','date','customer','phone','vehicle','plate','payment','discount','warranty','note'].forEach(id=>$(id).addEventListener('input',update));
+}
+function data(){return {invNo:val('invNo'),date:val('date'),customer:val('customer'),phone:val('phone'),vehicle:val('vehicle'),plate:val('plate'),payment:val('payment'),discount:+val('discount')||0,warranty:val('warranty'),note:val('note'),items:JSON.parse(JSON.stringify(items))}}
+function load(d){Object.entries(d).forEach(([k,v])=>{if(k!=='items' && $(k))$(k).value=v});items=d.items||[];renderEditor();update()}
+function saveInvoice(){let d=data();let h=JSON.parse(localStorage.getItem('primaInvoices')||'[]');h.unshift(d);h=h.slice(0,20);localStorage.setItem('primaInvoices',JSON.stringify(h));renderHistory();alert('Transaksi tersimpan.')}
+function renderHistory(){let h=JSON.parse(localStorage.getItem('primaInvoices')||'[]');$('history').innerHTML=h.length?h.map((d,i)=>`<div class="history-item" onclick='load(JSON.parse(localStorage.getItem("primaInvoices"))[${i}])'><b>${esc(d.invNo)}</b><br>${esc(d.customer||'Tanpa nama')} · ${rupiah(d.items.reduce((a,x)=>a+x.qty*x.price,0)-d.discount)}</div>`).join(''):'<div style="font-size:12px;color:#888;margin-top:8px">Belum ada transaksi.</div>'}
+function newInvoice(){items=[{name:'',qty:1,price:0}];$('invNo').value=makeNo();$('date').value=today();$('customer').value='';$('phone').value='';$('vehicle').value='';$('plate').value='';$('payment').value='CASH';$('discount').value=0;$('warranty').value='17 Agt 17 Okt';$('note').value='Terima kasih sudah servis kendaraan anda di bengkel kami';renderEditor();update()}
+$('invNo').value=makeNo();$('date').value=today();renderEditor();wire();renderHistory();update();
+</script>
+</body>
+</html>
